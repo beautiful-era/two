@@ -5,7 +5,7 @@
 
 int main(){
 
-    int a= 9; int b= 1;
+    int a= 7; int b= 7;
     printf("%d",a+b);
     return a+b;
 
